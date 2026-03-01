@@ -1,0 +1,32 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Env
+**/.env
+
+# Node
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Expo / React Native
+**/.expo/
+**/dist/
+**/.expo-shared/
+**/*.apk
+**/*.aab
+**/*.keystore
+**/android/
+**/ios/
+
+# Build artifacts
+**/build/
+**/coverage/
+
+# Local temp
+tmp_coords.json
+tmp_overpass.json
